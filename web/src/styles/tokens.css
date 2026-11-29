@@ -1,0 +1,127 @@
+/* AutoOps Design System — "TOMORROW" Editorial Orchid & Electric Orange Tokens */
+
+:root, [data-theme="tomorrow"], [data-theme="orchid"], [data-theme="dark"] {
+  /* ==============================================================================
+     1. Core Canvas & Surfaces (Exact Prompt Specification)
+     ============================================================================== */
+  --bg-canvas: #E0A8D7;
+  --bg-canvas-gradient: linear-gradient(135deg, #E3ABDA 0%, #E0A8D7 50%, #DBAAD7 100%);
+  --bg-surface: rgba(255, 255, 255, 0.18);
+  --bg-surface-elevated: rgba(255, 255, 255, 0.28);
+  --bg-surface-glass: rgba(227, 171, 218, 0.78);
+  --bg-code: #23022B; /* Deepest aubergine for code blocks/terminals */
+
+  /* ==============================================================================
+     2. Typography & Ink (Never pure #000000)
+     ============================================================================== */
+  --ink-primary: #30013A;     /* Massive display titles, primary headings, icons */
+  --ink-secondary: #4A1A54;   /* Subcopy, kickers, navigation links, body text */
+  --ink-muted: rgba(48, 1, 58, 0.65); /* Captions, metadata, timestamps */
+  --ink-on-accent: #FFF8FC;   /* Text on electric orange or deep aubergine fills */
+
+  /* ==============================================================================
+     3. Focal Pop Accent (Electric Tangerine / Glossy Orange)
+     ============================================================================== */
+  --accent-orange: #F25D17;
+  --accent-orange-bright: #FF6B1A;
+  --accent-orange-deep: #C83E00;
+  --accent-orange-glow: rgba(242, 93, 23, 0.22);
+  --accent-orange-bg: rgba(242, 93, 23, 0.12);
+
+  /* ==============================================================================
+     4. Borders & Dividers
+     ============================================================================== */
+  --border-hairline: rgba(48, 1, 58, 0.25);
+  --border-strong: #30013A;
+  --divider-rule: 1.5px solid #30013A;
+
+  /* ==============================================================================
+     5. Typography Fonts (Tomorrow Editorial Signature)
+     ============================================================================== */
+  --font-display: 'Anton', 'Bebas Neue', Impact, sans-serif;
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Monaco, Consolas, monospace;
+
+  /* ==============================================================================
+     6. Component Backward-Compatibility Token Mappings
+     (Ensures ALL existing components immediately render in Tomorrow aesthetic)
+     ============================================================================== */
+  --bg-base: var(--bg-canvas);
+  --bg-panel: var(--bg-surface);
+  --bg-terminal: var(--bg-code);
+  --bg-contrast: var(--ink-primary);
+
+  --header-bg: rgba(227, 171, 218, 0.85);
+  --header-border: var(--border-hairline);
+
+  --border-subtle: var(--border-hairline);
+  --border-hover: var(--ink-primary);
+  --border-active: var(--accent-orange);
+
+  --text-primary: var(--ink-primary);
+  --text-secondary: var(--ink-secondary);
+  --text-muted: var(--ink-muted);
+  --text-invert: var(--ink-on-accent);
+  --text-on-accent: var(--ink-on-accent);
+
+  /* Dynamic Accents */
+  --accent-cyan: var(--accent-orange);
+  --accent-cyan-dim: var(--accent-orange-deep);
+  --accent-cyan-bg: rgba(242, 93, 23, 0.12);
+  --accent-cyan-glow: var(--accent-orange-glow);
+
+  --accent-green: var(--accent-orange);
+  --accent-green-dim: var(--accent-orange-deep);
+  --accent-green-bg: rgba(242, 93, 23, 0.12);
+  --accent-green-glow: var(--accent-orange-glow);
+
+  /* Status Colors */
+  --status-pass: var(--ink-primary);
+  --status-pass-bg: rgba(242, 93, 23, 0.18);
+  --status-pass-border: rgba(242, 93, 23, 0.45);
+
+  --status-warn: var(--accent-orange);
+  --status-warn-bg: rgba(242, 93, 23, 0.18);
+  --status-warn-border: rgba(242, 93, 23, 0.45);
+
+  --status-fail: #900C3F;
+  --status-fail-bg: rgba(144, 12, 63, 0.16);
+  --status-fail-border: rgba(144, 12, 63, 0.45);
+
+  --status-notrun: var(--ink-secondary);
+  --status-notrun-bg: rgba(48, 1, 58, 0.12);
+  --status-notrun-border: rgba(48, 1, 58, 0.35);
+
+  /* Dimensions & Spacing */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+  --radius-xl: 20px;
+  --radius-pill: 9999px;
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-20: 80px;
+
+  --container-max-width: 1280px;
+  --header-height: 84px;
+
+  /* Shadows */
+  --shadow-subtle: 0 1px 3px rgba(48, 1, 58, 0.08);
+  --shadow-panel: 0 8px 32px rgba(48, 1, 58, 0.06);
+  --shadow-glow-orange: 0 0 24px var(--accent-orange-glow);
+  --shadow-glow-cyan: 0 0 24px var(--accent-orange-glow);
+  --shadow-glow-green: 0 0 24px var(--accent-orange-glow);
+
+  /* Transitions */
+  --transition-fast: 150ms cubic-bezier(0.16, 1, 0.3, 1);
+  --transition-normal: 250ms cubic-bezier(0.16, 1, 0.3, 1);
+}
